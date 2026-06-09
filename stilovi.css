@@ -1,0 +1,39 @@
+body{
+background-color: lightgray;
+font-size: 15pt;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2,h3,h4{
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+color: green;
+
+}
+p{
+    color: black
+    ;
+    font-weight: bold;
+font-size: 13pt;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h5{
+    background-color: gold;
+    color: olive;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-right: 1250px;
+
+}
+ nav{
+      display: inline;
+      width: 20%;
+      
+     }
+     a{
+      border: 3px solid black
+      ;background-color: gray;
+      color: green;
+      text-decoration: wavy;
+      border-radius: 30px;
+    font-size: 20px;
+     }
+     nav :hover{background-color: black;}
+     img{float: right;}
